@@ -85,9 +85,9 @@ If you find this paper helpful in your research, please consider citing it.
   journal={IEEE Transactions on Geoscience and Remote Sensing}, 
   title={From Spatial-Guidance to Spectral-Correlation: A Token-Aware Transformer for Hyperspectral Remote Sensing Image Generation}, 
   year={2026},
-  volume={},
+  volume={64},
   number={},
-  pages={1-1},
+  pages={5535514-5535514},
   doi={10.1109/TGRS.2026.3751407}}
 
 ```
